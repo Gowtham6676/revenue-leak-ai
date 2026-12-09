@@ -1,4 +1,4 @@
-> **Live Demo:** _Coming soon - add your Streamlit Community Cloud URL here once deployed._
+> **Live Demo:** [https://revenue-leak-ai-vkpvpczamknrmxjpwt3cj3.streamlit.app/](https://revenue-leak-ai-vkpvpczamknrmxjpwt3cj3.streamlit.app/)
 
 # Revenue Leak AI - Autonomous Revenue Recovery System
 
